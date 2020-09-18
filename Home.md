@@ -5,10 +5,10 @@ Assignment 4 for COM306
 
 Hi! This is Jing. I'm a senior. I major in Philosophy and I also LOVE COMPUTER SCIENCE!
 simple text is easy
-#Different
-##level of
-###headers?
-####iguess
+
+### third level
+#### fourth level
+##### fifth level
 
 **the bold type**
 ~~a strikethrough?~~
